@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+<defs>
+ <radialGradient id="space"><stop stop-color="#172c67"/><stop offset=".65" stop-color="#08132e"/><stop offset="1" stop-color="#030713"/></radialGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".35" stop-color="#b9eaff"/><stop offset=".7" stop-color="#7b82d7"/><stop offset="1" stop-color="#f4d9ff"/></linearGradient>
+ <linearGradient id="neon"><stop stop-color="#00eaff"/><stop offset=".52" stop-color="#577cff"/><stop offset="1" stop-color="#ec38ff"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff6bb"/><stop offset=".45" stop-color="#ffbf3f"/><stop offset="1" stop-color="#9e4c10"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="900" height="900" rx="70" fill="url(#space)"/>
+<circle cx="450" cy="390" r="290" fill="none" stroke="#1b8cff" stroke-width="2" opacity=".55"/>
+<circle cx="450" cy="390" r="260" fill="none" stroke="#9c42ff" stroke-width="2" opacity=".45"/>
+<path d="M75 310C180 95 690 65 825 300S760 690 450 720 10 560 75 310Z" fill="none" stroke="url(#neon)" stroke-width="9" filter="url(#glow)"/>
+<circle cx="450" cy="400" r="235" fill="#071126" stroke="#4268c9" stroke-width="3"/>
+<path d="M200 240Q300 75 465 145Q560 70 710 185Q640 170 615 230Q705 235 740 310Q670 285 625 325Q680 375 650 435Q610 370 560 365" fill="#101d40" stroke="url(#neon)" stroke-width="9" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="M590 210l70-30-34 61 60 17-75 22-33 62-17-66-58-20 67-14z" fill="#0c1734" stroke="#b65aff" stroke-width="5"/>
+<path d="M235 180l35-45 35 45 38-42 36 42 45-68 44 68 39-42 38 42" fill="none" stroke="url(#gold)" stroke-width="17" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="M235 180Q450 260 665 180L650 225Q450 295 250 225Z" fill="url(#gold)" stroke="#fff1b1" stroke-width="5"/>
+<path d="M450 120l20 30-20 30-20-30z" fill="#12dfff" stroke="#fff" stroke-width="4"/>
+<path d="M235 650V300H390Q520 300 520 405Q520 510 390 510H330V650Z M330 430H385Q425 430 425 405Q425 380 385 380H330Z" fill="url(#metal)" stroke="#a9f6ff" stroke-width="7" filter="url(#glow)"/>
+<path d="M495 650V410L670 650V300H585V470L495 360" fill="url(#metal)" stroke="#a9f6ff" stroke-width="7" filter="url(#glow)"/>
+<path d="M320 425l35-35 35 35M355 390v70M390 425h35" fill="none" stroke="#00eaff" stroke-width="10" stroke-linecap="round"/>
+<path d="M115 520C260 700 650 720 790 500" fill="none" stroke="url(#neon)" stroke-width="12" stroke-linecap="round" filter="url(#glow)"/>
+<g transform="translate(345 690)" fill="#0b1530" stroke="url(#neon)" stroke-width="8" filter="url(#glow)"><path d="M0 25Q0-10 42 0L90 18 138 0Q180-10 180 25L165 75H15Z"/><path d="M42 20v38M23 39h38" stroke="#d9faff" stroke-width="8"/><circle cx="130" cy="28" r="8" fill="#ffca55"/><circle cx="151" cy="48" r="8" fill="#e45bff"/></g>
+<text x="450" y="820" text-anchor="middle" fill="url(#metal)" font-family="Arial,sans-serif" font-size="54" font-weight="900" letter-spacing="3">PORIA NAJIMI</text>
+<text x="450" y="865" text-anchor="middle" fill="#7eeeff" font-family="Arial,sans-serif" font-size="20" letter-spacing="4">DREAM BIG • CODE BETTER • BUILD THE FUTURE</text>
+</svg>
